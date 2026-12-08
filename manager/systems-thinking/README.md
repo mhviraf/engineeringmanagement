@@ -12,8 +12,9 @@
     * buffers: extra slack to absorb shocks e.g. redundant servers or buffer in roadmaps.
     *  stock-and-flow structures: e.g. in a hiring pipeline, redesigning the pipeline itself (& say reducing interview bottlenecks) often has more impact than just "working harder".
     * delays: hiring more people doesn’t instantly increase output, there’s a ramp-up delay. a change in process might feel like “nothing’s happening” for months, then suddenly the effect shows up.
-    * reinforcing (virtuous) loops e.g. every time your team ships faster, leadership trusts them more, so they get more autonomy, which makes them move even faster.
-    * balancing (vicious) loops e.g. more autonomy might also trigger mistakes, which slows shipping, which reduces trust.
+    * virtuous loops: a good result feeds back to produce more of the same e.g. every time your team ships faster, leadership trusts them more, so they get more autonomy, which makes them move even faster.
+    * vicious loops: a bad result feeds back to produce more of the same e.g. a missed deadline lowers trust, which brings more oversight and status reporting, which slows the team down and leads to more missed deadlines.
+    * balancing loops: counteract change and pull the system back toward a set point. they are neither good nor bad; they are what keeps a system stable, and also what resists the change you are trying to make. e.g. more autonomy might also trigger mistakes, which slows shipping, which reduces trust, which reduces autonomy again.
     * information flow: who gets what info, and when? e.g. if incident data is siloed in SRE, dev teams repeat the same mistakes.
     * rules of the system e.g. “no code merges without tests” -> reshapes engineering habits. rules are powerful leverage points, but people will often work around them (rule beating).
     * self-organization e.g. allowing teams to choose their own tools or workflows instead of mandating everything top-down, increases resilience and innovation.
