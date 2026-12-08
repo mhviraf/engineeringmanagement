@@ -8,10 +8,10 @@ This repository is a collection of insights I've gathered from books, conversati
 2. [Styles](management/styles.md)
 
 ### 2. [Manager](manager/README.md)
-1. [Technical leadership](manager/technical-leadership/README.md) *(empty)*
-   1. [Product partnership](manager/technical-leadership/product-partnership.md) *(empty)*
-   2. [Ownership and delivery](manager/technical-leadership/ownership-and-delivery.md) *(empty)*
-   3. [Agency](manager/technical-leadership/agency.md) *(empty)*
+1. Technical leadership
+   1. Product partnership
+   2. Ownership and delivery
+   3. Agency
 2. [Emotional intelligence](manager/emotional-intelligence/README.md)
    1. [Self awareness](manager/emotional-intelligence/self-awareness.md)
    2. [Self management](manager/emotional-intelligence/self-management.md)
@@ -23,14 +23,14 @@ This repository is a collection of insights I've gathered from books, conversati
 4. [IC to manager](manager/ic-to-manager.md)
 
 ### 3. [Team](team/README.md)
-1. [Product](team/product/README.md) *(empty)*
+1. Product
    1. [Mission, vision, and strategy](team/product/mission-vision-and-strategy.md)
    2. [States](team/product/states.md)
-   3. [Stages](team/product/stages.md) *(empty)*
+   3. Stages
    4. [Metrics](team/product/metrics.md)
    5. [Product management](team/product/product-management.md)
    6. [Innovation](team/product/innovation.md)
-2. [People](team/people/README.md) *(empty)*
+2. People
    1. [Trust](team/people/trust.md)
    2. [Collaboration](team/people/collaboration.md)
    3. [Culture](team/people/culture.md)
@@ -52,7 +52,7 @@ This repository is a collection of insights I've gathered from books, conversati
    8. [Oncall](team/processes/oncall.md)
    9. [Postmortems](team/processes/postmortems.md)
 
-### 4. [Team of teams (Organizations)](org/README.md) *(empty)*
+### 4. Team of teams (Organizations)
 1. [Organization topology](org/organization-topology.md)
 2. [Team topologies](org/team-topologies.md)
 3. [Team boundaries](org/team-boundaries.md)
